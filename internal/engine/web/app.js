@@ -112,7 +112,7 @@ function renderCurrentView() {
 		elements.answerForm.classList.add("hidden");
 		elements.continueButton.classList.remove("hidden");
 		elements.fileTools.classList.add("hidden");
-		elements.puzzleQuestion.textContent = puzzle.question || "";
+		elements.puzzleQuestion.textContent = "";
 		elements.answerInput.value = "";
 		elements.answerInput.focus();
 		elements.localFileInput.value = "";

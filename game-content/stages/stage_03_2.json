@@ -1,0 +1,64 @@
+{
+	"stageId": "stage_03_2",
+	"title": "Stage 3 + 1",
+	"urlSlug": "comigo",
+	"displayOnly": false,
+	"puzzles": [
+		{
+			"puzzleId": "puzzle_01",
+			"type": "textInput",
+			"question": "/comigo",
+			"caseSensitive": false,
+			"trimWhitespace": true,
+			"correctAnswers": [
+				{
+					"value": "mar português",
+					"isRegex": false
+				}
+			],
+			"partialAnswers": [
+				{
+					"pattern": "pista",
+					"isRegex": false,
+					"message": "remove o # do URL... se já fizeste isso talvez esteja quase a morder-te... lê bem!"
+				},
+				{
+					"pattern": "stage 3",
+					"isRegex": false,
+					"message": "espera, está diferente o titulo?"
+				},
+				{
+					"pattern": "stage 3 + 1",
+					"isRegex": false,
+					"message": "nunca fui bom a matemática, só louco mesmo..."
+				},
+				{
+					"pattern": "cifra",
+					"isRegex": false,
+					"message": "cifra? hm... qual será o tipo? procura por pistas sobre isso"
+				},
+				{
+					"pattern": "fernando pessoa",
+					"isRegex": false,
+					"message": "quase isso..."
+				},
+				{
+					"pattern": "mensagem",
+					"isRegex": false,
+					"message": "esse é o livro, procuro o título"
+				},
+				{
+					"pattern": "source",
+					"isRegex": false,
+					"message": "espero que gostes dessa página, é apenas uma explicação da origem da minha palavra favorita, mais nada"
+				},
+				{
+					"pattern": "comigo",
+					"isRegex": false,
+					"message": "uhm... sim..."
+				}
+			]
+		}
+	],
+	"nextStageId": "stage_04"
+}

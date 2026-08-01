@@ -1,7 +1,7 @@
 Run
 
 ```powershell
-go run ./cmd/all-ice-engine -content -game-content
+go run ./cmd/all-ice-engine -content game-content
 ```
 
 Build

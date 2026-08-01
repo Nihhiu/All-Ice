@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Source</title>
+</head>
+
+<body>
+    <p>Comigo é um exemplo de redundância histórica de uma palavra</p>
+    <p>A sua origem no tempo de <b>César</b> foi <i>mecum</i>, literalmente composto por <i>mim</i> + <i>com</i></p>
+    <p>Com o tempo a palavra evoluiu para <i>migo</i>, a população já não reconhecia <br/> o seu significado, então adicionaram outro <i>com</i></p>
+    <p>Dessa forma, resultando em comigo</p>
+    <!-- XyhszepietireWieepqeresitiuyire -->
+
+    <script>
+        function removeComments() {
+            const walker = document.createTreeWalker(
+                document.body,
+                NodeFilter.SHOW_COMMENT,
+                null,
+                false
+            );
+
+            const comments = [];
+            while (walker.nextNode()) {
+                comments.push(walker.currentNode);
+            }
+
+            comments.forEach(function (comment) {
+                comment.remove();
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', removeComments);
+    </script>
+</body>
+
+</html>

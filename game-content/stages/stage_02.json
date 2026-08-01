@@ -1,21 +1,21 @@
 {
 	"stageId": "stage_02",
 	"title": "Stage 2",
-	"urlSlug": "placeholder",
+	"urlSlug": "frio-e-quente",
 	"displayOnly": false,
 	"puzzles": [
 		{
 			"puzzleId": "puzzle_01",
 			"type": "textInput",
-			"question": "",
+			"question": "tipos de cor",
 			"mediaReferences": [
-				"/texto-enganador-haha"
+				"/bite"
 			],
 			"caseSensitive": false,
 			"trimWhitespace": true,
 			"correctAnswers": [
 				{
-					"value": "delitro",
+					"value": "livro",
 					"isRegex": false
 				}
 			],
@@ -23,7 +23,7 @@
 				{
 					"pattern": "pista",
 					"isRegex": false,
-					"message": "default message"
+					"message": "se olhares bem para a imagem, são grupos de quantas cores?"
 				},
 				{
 					"pattern": "stage 2",
@@ -31,13 +31,77 @@
 					"message": "olha só, depois do 1 vem o 2..."
 				},
 				{
-					"pattern": "binario",
+					"pattern": "cor",
 					"isRegex": false,
-					"message": "olha só, depois do 1 vem o 2..."
+					"message": "acho que tem mais do que uma..."
+				},
+				{
+					"pattern": "cores",
+					"isRegex": false,
+					"message": "muito bem Sherlock, esses teus olhos de águia não veêm mais nada?"
+				},
+				{
+					"pattern": "frio[\\s-_]e[\\s-_]quente",
+					"isRegex": true,
+					"message": "decide-te, ou é um ou é o outro!"
+				},
+				{
+					"pattern": "binário",
+					"isRegex": false,
+					"message": "... talvez"
+				},
+				{
+					"pattern": "frio",
+					"isRegex": false,
+					"message": "a água congela a ..."
+				},
+				{
+					"pattern": "quente",
+					"isRegex": false,
+					"message": "a água ferve a ..."
+				},
+				{
+					"pattern": "azul",
+					"isRegex": false,
+					"message": "frio"
+				},
+				{
+					"pattern": "roxo",
+					"isRegex": false,
+					"message": "frio"
+				},
+				{
+					"pattern": "ciano",
+					"isRegex": false,
+					"message": "frio"
+				},
+				{
+					"pattern": "verde",
+					"isRegex": false,
+					"message": "frio"
+				},
+				{
+					"pattern": "vermelho",
+					"isRegex": false,
+					"message": "quente"
+				},
+				{
+					"pattern": "amarelo",
+					"isRegex": false,
+					"message": "quente"
+				},
+				{
+					"pattern": "laranja",
+					"isRegex": false,
+					"message": "quente"
+				},
+				{
+					"pattern": "magenta",
+					"isRegex": false,
+					"message": "quente"
 				}
-        
 			]
 		}
 	],
-	"nextStageId": "stage_02"
+	"nextStageId": "stage_03_1"
 }

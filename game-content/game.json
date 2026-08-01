@@ -5,6 +5,8 @@
   "routeMappings": {
     "/introduction": "assets/introduction.txt",
     "/metadata": "assets/fernando.txt",
-    "/texto-enganador-haha": "assets/texto-enganador-haha.png"
+    "/texto-enganador-haha": "assets/texto-enganador-haha.png",
+    "/bite": "assets/bite.png",
+    "/comigo": "assets/comigo.html"
   }
 }

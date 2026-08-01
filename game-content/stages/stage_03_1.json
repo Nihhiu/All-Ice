@@ -1,0 +1,59 @@
+{
+	"stageId": "stage_03_1",
+	"title": "Stage 3",
+	"urlSlug": "cum-me-cum",
+	"displayOnly": false,
+	"puzzles": [
+		{
+			"puzzleId": "puzzle_01",
+			"type": "textInput",
+			"question": "romantica",
+			"caseSensitive": false,
+			"trimWhitespace": true,
+			"correctAnswers": [
+				{
+					"value": "  ",
+					"isRegex": false
+				}
+			],
+			"partialAnswers": [
+				{
+					"pattern": "pista",
+					"isRegex": false,
+					"message": "mantém o # no URL"
+				},
+				{
+					"pattern": "stage 3",
+					"isRegex": false,
+					"message": "suri furize!!!!!"
+				},
+				{
+					"pattern": "cum[\\s-_]me[\\s-_]cum",
+					"isRegex": true,
+					"message": "o que? fala em português!"
+				},
+				{
+					"pattern": "com[\\s-_]mi[\\s-_]com",
+					"isRegex": true,
+					"message": "com mi com? isso não é a origem da palavra ... ...?"
+				},
+				{
+					"pattern": "cum",
+					"isRegex": false,
+					"message": "hahah, és muito engraçado/a..."
+				},
+				{
+					"pattern": "comigo",
+					"isRegex": false,
+					"message": "isso! exatamente! mas... e agora? o que se faz com essa palavra?"
+				},
+				{
+					"pattern": "fernando pessoa",
+					"isRegex": false,
+					"message": "SPOILERS SPOILERS!!"
+				}
+			]
+		}
+	],
+	"nextStageId": "stage_03_1"
+}
