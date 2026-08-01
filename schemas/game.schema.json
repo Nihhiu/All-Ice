@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://all-ice.local/schemas/game.schema.json",
+  "title": "ARG Game Config",
+  "type": "object",
+  "required": [
+    "gameId",
+    "title",
+    "startingStageId"
+  ],
+  "properties": {
+    "gameId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "introMessage": {
+      "type": "string"
+    },
+    "startingStageId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "completionMessage": {
+      "type": "string"
+    },
+    "incorrectMessage": {
+      "type": "string",
+      "description": "Message shown when user inputs an incorrect guess (no match)"
+    },
+    "closeMessage": {
+      "type": "string",
+      "description": "Message shown when user inputs a close/partial guess"
+    },
+    "routeMappings": {
+      "type": "object",
+      "description": "Map URL path to a file inside game-content",
+      "patternProperties": {
+        "^/[-a-zA-Z0-9_./]*$": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

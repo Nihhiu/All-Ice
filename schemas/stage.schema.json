@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://all-ice.local/schemas/stage.schema.json",
+  "title": "ARG Stage",
+  "type": "object",
+  "required": [
+    "stageId",
+    "title",
+    "urlSlug"
+  ],
+  "properties": {
+    "stageId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "urlSlug": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9-]+$",
+      "description": "URL-friendly slug for this stage"
+    },
+    "displayOnly": {
+      "type": "boolean",
+      "default": false
+    },
+    "mediaReferences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "hiddenMessages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "nextStageId": {
+      "type": "string"
+    },
+    "onEnterActions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/action"
+      }
+    },
+    "puzzles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/puzzle"
+      }
+    }
+  },
+  "$defs": {
+    "action": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "showMessage",
+            "openUrl",
+            "loadStage",
+            "loadPuzzle",
+            "completeGame"
+          ]
+        },
+        "message": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "stageId": {
+          "type": "string"
+        },
+        "puzzleId": {
+          "type": "string"
+        },
+        "delayMs": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "answerPattern": {
+      "type": "object",
+      "required": ["value"],
+      "properties": {
+        "value": {
+          "type": "string"
+        },
+        "isRegex": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "partialAnswer": {
+      "type": "object",
+      "required": ["pattern", "message"],
+      "properties": {
+        "pattern": {
+          "$ref": "#/$defs/answerPattern"
+        },
+        "message": {
+          "type": "string",
+          "description": "Feedback message shown when this partial answer matches"
+        }
+      },
+      "additionalProperties": false
+    },
+    "puzzle": {
+      "type": "object",
+      "required": ["puzzleId", "type", "question"],
+      "properties": {
+        "puzzleId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "textInput",
+            "urlNavigation",
+            "codeAnalysis",
+            "fileInteraction"
+          ]
+        },
+        "question": {
+          "type": "string"
+        },
+        "mediaReferences": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "hiddenMessages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "caseSensitive": {
+          "type": "boolean",
+          "default": false
+        },
+        "trimWhitespace": {
+          "type": "boolean",
+          "default": true
+        },
+        "correctAnswers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/answerPattern"
+          }
+        },
+        "partialAnswers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/partialAnswer"
+          }
+        },
+        "onCorrect": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/action"
+          }
+        },
+        "onIncorrect": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/action"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

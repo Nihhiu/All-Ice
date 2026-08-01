@@ -1,0 +1,52 @@
+{
+	"stageId": "stage_01",
+	"title": "Stage 1",
+	"urlSlug": "metadata",
+	"displayOnly": false,
+	"puzzles": [
+		{
+			"puzzleId": "puzzle_01",
+			"type": "textInput",
+			"question": "",
+			"mediaReferences": [
+				"/texto-enganador-haha"
+			],
+			"caseSensitive": false,
+			"trimWhitespace": true,
+			"correctAnswers": [
+				{
+					"value": "delitro",
+					"isRegex": false
+				}
+			],
+			"partialAnswers": [
+				{
+					"pattern": "metadata",
+					"isRegex": false,
+					"message": "pelo menos sei que sabes ler e mexer com URLs..."
+				},
+				{
+					"pattern": "stage 1",
+					"isRegex": false,
+					"message": "é o nome do nivel, mas duvido que tenha algo a haver com a resposta..."
+				},
+				{
+					"pattern": "texto[\\s-_]enganador[\\s-_]haha",
+					"isRegex": true,
+					"message": "... fui apanhado em flagrante ... ..."
+				},
+				{
+					"pattern": "delito",
+					"isRegex": false,
+					"message": "ainda bem que reconheces o que não acabei, e agora...?"
+				},
+				{
+					"pattern": "pista",
+					"isRegex": false,
+					"message": "este nível é uma combinação de trabalho com links e feedback, espero não ter dito demasiado..."
+				}				
+			]
+		}
+	],
+	"nextStageId": "stage_02"
+}

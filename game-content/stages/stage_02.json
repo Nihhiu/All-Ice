@@ -1,0 +1,43 @@
+{
+	"stageId": "stage_02",
+	"title": "Stage 2",
+	"urlSlug": "placeholder",
+	"displayOnly": false,
+	"puzzles": [
+		{
+			"puzzleId": "puzzle_01",
+			"type": "textInput",
+			"question": "",
+			"mediaReferences": [
+				"/texto-enganador-haha"
+			],
+			"caseSensitive": false,
+			"trimWhitespace": true,
+			"correctAnswers": [
+				{
+					"value": "delitro",
+					"isRegex": false
+				}
+			],
+			"partialAnswers": [
+				{
+					"pattern": "pista",
+					"isRegex": false,
+					"message": "default message"
+				},
+				{
+					"pattern": "stage 2",
+					"isRegex": false,
+					"message": "olha só, depois do 1 vem o 2..."
+				},
+				{
+					"pattern": "binario",
+					"isRegex": false,
+					"message": "olha só, depois do 1 vem o 2..."
+				}
+        
+			]
+		}
+	],
+	"nextStageId": "stage_02"
+}

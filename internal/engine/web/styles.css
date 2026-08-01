@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Courier New", Courier, monospace;
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.screen {
+  width: 100%;
+  max-width: 800px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+header {
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: normal;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+h2 {
+  font-size: 2.5rem;
+  font-weight: normal;
+  margin: 0 0 30px;
+  letter-spacing: 2px;
+}
+
+#game-intro,
+#stage-description,
+#puzzle-question {
+  font-size: 1.1rem;
+  margin: 20px 0;
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+.media-list {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.media-list img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 40px auto 0;
+  width: 100%;
+  max-width: 400px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 8px 12px;
+  font-family: inherit;
+  font-size: 1.1rem;
+  border: none;
+  background: #fff;
+  color: #000;
+  outline: none;
+}
+
+button {
+  padding: 8px 20px;
+  font-family: inherit;
+  font-size: 1.1rem;
+  border: none;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.feedback {
+  margin-top: 20px;
+  min-height: 1.5em;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.hidden {
+  display: none;
+}
+
+#file-tools {
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.file-preview {
+  background: #111;
+  color: #fff;
+  padding: 10px;
+  text-align: left;
+  font-size: 0.7rem;
+  max-height: 150px;
+  overflow: auto;
+  border: 1px solid #222;
+}
+
+.media-item {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.media-embed {
+  width: 100%;
+  height: 400px;
+  border: 1px solid #333;
+  background: #111;
+  margin: 0 auto;
+  display: block;
+}
+
+.media-content {
+  background: #111;
+  color: #fff;
+  padding: 15px;
+  text-align: left;
+  font-size: 0.75rem;
+  max-height: 300px;
+  overflow: auto;
+  border: 1px solid #222;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
+.media-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #333;
+  background: #000;
+}
+
+.media-audio {
+  width: 100%;
+  margin-top: 10px;
+  filter: invert(100%) hue-rotate(180deg) brightness(1.5);
+}

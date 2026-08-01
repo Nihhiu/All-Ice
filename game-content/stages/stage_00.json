@@ -1,0 +1,10 @@
+{
+    "stageId": "stage_00",
+    "title": "Ínicio",
+    "urlSlug": "tudo-tem-um-comeco",
+    "displayOnly": true,
+    "mediaReferences": [
+        "/introduction"
+    ],
+    "nextStageId": "stage_01"
+}

@@ -1,0 +1,10 @@
+{
+  "startingStageId": "stage_00",
+  "completionMessage": "!!!",
+  "incorrectMessage": "... pensa bem...",
+  "routeMappings": {
+    "/introduction": "assets/introduction.txt",
+    "/metadata": "assets/fernando.txt",
+    "/texto-enganador-haha": "assets/texto-enganador-haha.png"
+  }
+}
